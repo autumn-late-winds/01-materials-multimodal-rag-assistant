@@ -8,7 +8,7 @@ An MVP web application for materials science papers. It uploads PDFs, extracts p
 
 ## Visual Demo Flow
 
-![Upload, index, retrieve, and cite](docs/images/workflow.svg)
+![Upload, index, retrieve, and cite](docs/images/workflow.png)
 
 ## What Works Now
 
