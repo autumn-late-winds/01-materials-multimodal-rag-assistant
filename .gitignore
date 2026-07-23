@@ -6,6 +6,7 @@ pytest-cache-files-*/
 node_modules/
 dist/
 frontend/node_modules/.vite/
+frontend/.vite-cache*/
 backend/data/uploads/*
 backend/data/figures/*
 backend/data/*.json
