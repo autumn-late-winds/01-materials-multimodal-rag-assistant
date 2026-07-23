@@ -2,6 +2,14 @@
 
 An MVP web application for materials science papers. It uploads PDFs, extracts page text, tables, figure/page evidence, builds a citation-preserving RAG index, and answers questions with retrieved evidence.
 
+## Web Preview
+
+![Materials Multimodal RAG Assistant dashboard](docs/images/dashboard.png)
+
+## Visual Demo Flow
+
+![Upload, index, retrieve, and cite](docs/images/workflow.svg)
+
 ## What Works Now
 
 - Upload one or more PDF files.
