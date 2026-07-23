@@ -148,12 +148,3 @@ npx playwright install chromium
 $env:E2E_PDF_PATH="C:\path\to\paper.pdf"
 npm run e2e:ui
 ```
-
-## Limitations and TODO
-
-- Qdrant is included in Compose, but this phase uses the local vector store by default.
-- The answer generator is a grounded template, not a real LLM call yet.
-- VLM summaries are placeholders unless a provider implementation is added.
-- Figure extraction uses caption heuristics and page rendering, not precise figure bounding boxes.
-- Table extraction depends on PDF quality.
-- Future phases should add OpenAI-compatible chat/VLM clients, Qdrant upsert/search, stronger reranking, async indexing jobs, and richer tests with synthetic PDFs.
